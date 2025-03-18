@@ -18,7 +18,13 @@ eval()函数中的[self.eval_func](https://github.com/yyq19990828/PaddleClas/blo
 在`evaluation=ppcls/engine/evaluation/__init__.py`中找到`'classification'+'_eval'`
 
 ![image](https://github.com/user-attachments/assets/8648362c-a4c4-4d08-9d7f-9276bbe1e898)
+
 `classification_eval`函数来自
 
 ![image](https://github.com/user-attachments/assets/68e4d101-2c78-4ae7-834c-4b23ea7aa7b9)
 
+# `classification_eval`函数
+## 使用到的变量
+![mermaid-2025318 183319](https://github.com/user-attachments/assets/e1a01909-3e52-48db-8957-5c0915847602)
+## 流程图
+![mermaid-2025318 183624](https://github.com/user-attachments/assets/c8443feb-d5dd-428b-9934-11f0e471fb79)
